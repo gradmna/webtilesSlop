@@ -1,0 +1,11 @@
+{
+	"name": "webtiles",
+	"license": "MIT",
+	"type": "commonjs",
+	"main": "index.js",
+	"dependencies": {
+		"jsdom": "^29.1.1",
+		"node-fetch": "^3.3.2",
+		"readline-sync": "^1.4.10"
+	}
+}
